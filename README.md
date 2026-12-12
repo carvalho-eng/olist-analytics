@@ -15,23 +15,25 @@ São Paulo concentrou 1.820 entregas atrasadas, com taxa de 4,49%. No Rio de Jan
 
 ## Relatório no Power BI Desktop
 
-![Vendas e logística](imagens/vendas.webp)
+![Vendas e logística](vendas.webp)
 
 <details>
 <summary>Experiência do cliente e prioridades regionais</summary>
 
-![Avaliações dos clientes](imagens/clientes.webp)
+![Avaliações dos clientes](clientes.webp)
 
-![Mapa e prioridades regionais](imagens/estrategia.webp)
+![Mapa e prioridades regionais](estrategia.webp)
 
 </details>
 
-[Consultar o SQL](executar.sql) · [Ver a consulta Power Query](PostgreSQL.pq) · [Explorar a base agregada](resultados/bi_olist.csv)
+[Consultar o SQL](executar.sql) · [Ver a consulta Power Query](PostgreSQL.pq) · [Explorar a base agregada](bi_olist.csv)
 
 
 ## Abrir no Windows
 
-1. Extraia o ZIP inteiro em uma pasta curta. Mantenha Olist.pbip ao lado de Olist.Report e Olist.SemanticModel.
+[Baixar o código e os dados agregados](https://github.com/carvalho-eng/olist-analytics/archive/refs/heads/main.zip) · [Baixar a prévia para navegador](./Previa.html?raw=true)
+
+1. Extraia o ZIP e abra a pasta que contém `montar.py`. Com Python 3 instalado, execute `python montar.py` nessa pasta. O script usa somente a biblioteca padrão e gera Olist.pbip, Olist.Report e Olist.SemanticModel. Mantenha os três juntos.
 2. Abra Olist.pbip no Power BI Desktop atualizado. Se o formato não estiver habilitado, confira as opções de recursos de visualização para projetos PBIP e relatório PBIR e reinicie o aplicativo.
 3. Clique em **Página Inicial → Atualizar** para carregar os dados incorporados. O projeto não inclui cache do Desktop. Salve como PBIX se quiser uma cópia única.
 4. Verifique 96.478 pedidos e R$ 13.221.498,11 em produtos antes de filtrar. Os filtros são locais de cada página. Em Experiência do cliente, alterne entre Com atraso e No prazo.
